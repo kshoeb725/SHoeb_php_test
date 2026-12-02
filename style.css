@@ -1,0 +1,23 @@
+
+    body {
+      background: linear-gradient(45deg, rgb(187, 51, 51), rgb(183, 191, 251), rgb(151, 151, 214), rgb(170, 228, 170));
+      background-size: 300% 300%;
+      animation: grad 5s ease infinite;
+    }
+
+    @keyframes grad {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+td:hover{
+    text-transform: capitalize;
+    text-decoration: underline wavy;
+    font-size: 25px;
+    
+}
+
