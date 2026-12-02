@@ -45,13 +45,13 @@ INSERT INTO `menu` (`id`, `dish_name`, `category`, `food_type`, `price`, `availa
 (3, 'Samsoa', 'A', 'Veg', 60.00, '10-05-2004', 'take your Samsoa 2222'),
 (4, 'Dosha', 'Red', 'veg', 1500.00, '15-05-2004', 'have your bit '),
 (5, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(6, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(7, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(8, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(9, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(10, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(11, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
-(12, 'burger', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99');
+(6, 'burger2', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(7, 'burger3', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(8, 'burger4', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(9, 'burger5', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(10, 'burger6', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(11, 'burger7', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99'),
+(12, 'burger8', 'B', 'Non Veg', 15000.00, '10-08-2004', 'Only for 99');
 
 
 -- --------------------------------------------------------
